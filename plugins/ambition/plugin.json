@@ -1,0 +1,5 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ambition",
+  "description": "Rewrites a prompt into a more ambitious one for strong models such as Claude Opus 5.5."
+}

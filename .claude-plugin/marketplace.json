@@ -1,0 +1,14 @@
+{
+  "name": "josemendozadev-harness-plugins-skills-public",
+  "description": "Public plugins and skills for every AI coding harness",
+  "owner": {
+    "name": "josemendozaorg"
+  },
+  "plugins": [
+    {
+      "name": "ambition",
+      "source": "./plugins/ambition",
+      "description": "Rewrites a prompt into a more ambitious one for strong models such as Claude Opus 5.5."
+    }
+  ]
+}
