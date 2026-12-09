@@ -1,0 +1,5 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "delusional",
+  "description": "Rewrites a prompt to aim far past usual targets for strong models such as Claude Opus 5.5 and Gemini 4 Neon, with checks that keep it honest."
+}

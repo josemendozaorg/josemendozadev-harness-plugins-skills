@@ -40,6 +40,7 @@ Keep the clone, because the links point to it. To remove a skill, delete its lin
 | Plugin | What it does |
 | --- | --- |
 | `ambition` | Rewrites a prompt into a more ambitious one. Best for big, open-ended work. |
+| `delusional` | Rewrites a prompt to aim for a result most people think is out of reach, with a floor, a target and a moonshot, each with a check the model can't edit. |
 
 ## Add a plugin
 

@@ -9,6 +9,11 @@
       "name": "ambition",
       "source": "./plugins/ambition",
       "description": "Rewrites a prompt into a more ambitious one for strong models such as Claude Opus 5.5."
+    },
+    {
+      "name": "delusional",
+      "source": "./plugins/delusional",
+      "description": "Rewrites a prompt to aim far past usual targets for strong models such as Claude Opus 5.5 and Gemini 4 Neon, with checks that keep it honest."
     }
   ]
 }
